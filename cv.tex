@@ -1,0 +1,277 @@
+%-------------------------
+% Medical Curriculum Vitae (CV) in Latex
+% Author : Alec Andersen
+% Based off of: https://github.com/jakegut/resume
+% License : MIT
+%------------------------
+
+\documentclass[11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------
+% Alec's Custom Commands
+
+\newcommand{\me}{\textbf{Andersen A}}
+
+\newcommand{\publication}[4]{
+    \small{\item {#1}. {#2}. \textit{#3}. {#4}.}
+}
+
+\newcommand{\presentation}[4]{
+    \item \begin{tabular*}{0.94\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}
+    {\small#3} \newline
+    {\small#4}
+}
+
+\newcommand{\research}[5]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \small{Mentor(s): #5}
+    \end{tabular*}
+}
+
+\newcommand{\award}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        {#1} & #2 \\
+    \end{tabular*}
+}
+
+\newcommand{\awardListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=-1pt]}
+\newcommand{\awardListEnd}{\end{itemize}}
+
+
+%----------------------------------------
+%---------- RESUME STARTS HERE ----------
+%----------------------------------------
+
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    \textbf{\Huge \scshape Alec Andersen} \\ \vspace{1pt}
+    \small 1725 Slough Avenue, Suite 200, Scranton, PA $|$ 012-867-5309 $|$ alecscv@example.com
+\end{center}
+
+
+%---------- EDUCATION -----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Prestigious University School of Medicine}{New York, NY}
+      {Doctor of Medicine (M.D.) Candidate}{Class of 2027}
+    \resumeSubheading
+      {Arizona State University}{Tempe, AZ}
+      {B.S., Biological Sciences}{Class of 2023}
+  \resumeSubHeadingListEnd
+
+
+%---------- RESEARCH EXPERIENCE -----------
+\section{Research Experience}
+    \resumeSubHeadingListStart
+    
+        \research
+            {Prestigious University SOM - Department of Cardiothoracic Neurosurgery}{New York, NY}
+            {Cardiothoracic Neurosurgery Research Fellow}{2024--Present}
+            {Dr. Nancy Writeascript, M.D.}
+
+        \research
+            {Arizona State University - Neurotrauma Lab}{Tempe, AZ}
+            {Undergraduate Research Assistant}{2021--2023}
+            {Dr. Robert Publisher, PhD.}
+
+  \resumeSubHeadingListEnd
+
+
+%---------- PUBLICATIONS -----------
+\section{Publications}
+    \begin{enumerate}
+
+        \publication
+            {\me, Writeascript N, Leet E, Mocking J}
+            {Surgical outcomes in cardiovascular intracranial hypertension: a systematic review and meta-analysis of cerebrospinal fluid shunting and venous sinus stenting}
+            {TOP Journal of Cardiothoracic Neurosurgery}
+            {2025}
+
+        \publication
+            {\me, Sherman P, Gukesh D, Publisher R}
+            {Remote ischemic conditioning reduced acute lung injury after traumatic brain injury}
+            {Neurotrauma Today}
+            {2023}
+        
+    \end{enumerate}
+
+
+%---------- WORKS PRESENTED -----------
+\section{Works Presented}
+    \begin{enumerate}
+    
+        \presentation
+            {American Association of Cardiovascular Neurological Surgeons (oral)}
+            {2025}
+            {Surgical outcomes in cardiovascular intracranial hypertension: a systematic review and meta-analysis of cerebrospinal fluid shunting and venous sinus stenting}
+            {Andersen A and Writeascript N}
+
+        \presentation
+            {National Neurotrauma Society (poster)}
+            {2023}
+            {Remote ischemic conditioning reduced acute lung injury after traumatic brain injury}
+            {Andersen A, Sherman P, Publisher R}
+        
+    \end{enumerate}
+
+
+%---------- AWARDS AND HONORS -----------
+\section{Awards and Honors}
+\awardListStart
+    \award{Forbes 30 Under 30}{2025}
+    \award{Elite Medical School Applicant}{2022}
+    \award{Arizona State University, College of Liberal Arts and Science, Deans List}{2019--2023}
+\awardListEnd
+
+
+%---------- INVOLVEMENT/LEADERSHIP -----------
+\section{Involvement/Leadership}
+    \resumeSubHeadingListStart
+    
+        \resumeSubheading
+          {Prestigious University School of Medicine}{2023--2025}
+          {Student Ambassador}{New York, NY}
+          \resumeItemListStart
+            \resumeItem{Met monthly with Prestigious University SOM curriculum designers to advocate for student interests.}
+          \resumeItemListEnd
+
+        \resumeSubheading
+          {Arizona State University Pre-Physician Club}{2019--2023}
+          {President}{Tempe, AZ}
+          \resumeItemListStart
+            \resumeItem{Coordinated study groups, volunteer opportunities, research opportunities, shadowing opportunities, and physician panels for all pre-med students at Arizona State University and beyond.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%---------- EMPLOYMENT -----------
+\section{Employment}
+    \resumeSubHeadingListStart
+          
+        \resumeSubheading
+          {The Chuckbox}{2019-2023}
+          {Line Cook}{Tempe, AZ}
+          \resumeItemListStart
+            \resumeItem{Prepared delicious hamburgers and french fries for the hungry, hungry students of Arizona State University.}
+            \resumeItem{Crafted innovative specialty menu items for the more adventerous students of Arizona State University.}
+          \resumeItemListEnd
+
+        \resumeSubheading
+          {Arizona State University, Academic Success Center}{2021-2022}
+          {Quantum Physics Tutor}{Tempe, AZ}
+          \resumeItemListStart
+            \resumeItem{Created weekly lesson plans and instructed PhD students on the principles of quantum physics.}
+          \resumeItemListEnd
+    
+      \resumeSubHeadingListEnd
+
+
+%---------- PROFESSIONAL MEMBERSHIPS -----------
+\section{Professional Memberships}
+\awardListStart
+        \item{Congress of Cardiovascular Neurological Surgeons}
+        \item{American Association of Cardiovascular Neurological Surgeons}
+\awardListEnd
+
+
+%---------- LANGUAGES -----------
+\section{Languages}
+\awardListStart
+        \item{English: Fluent}
+        \item{Spanish: Basic working proficiency}
+        \item{Tamil: No proficiency}
+\awardListEnd
+
+%-------------------------------------------
+\end{document}
